@@ -23,6 +23,13 @@ Los miembros del equipo deberán realizar todas o la gran mayoría de las siguie
 - Mirar documentación de [Asciidoc](https://asciidoc.org) y del estandar [Arc42](https://docs.arc42.org/home/) para ver como hacer correctamente la documentación.  
 - Mirar documentación de [Markdown](https://www.markdownguide.org/basic-syntax/) para la realización de Actas e Issues
 - Cada miembro creará su propia rama del Git a partir de la rama [Develop](https://github.com/Arquisoft/lomap_es3b/tree/develop).
+- Mirar documentación de SOLID   
+  * https://developero.io/blog/react-solid-example  
+  * https://github.com/RubenVerborgh/Solid-React-Components/tree/master
+  * https://solidcommunity.net
+  * https://www.inrupt.com/?gclid=Cj0KCQiA8t2eBhDeARIsAAVEga0_va8lEBL0j6xhO-ktf-DQoDYTB2zdElOAoN4DF2vcGuluOBTEDKMaAlAqEALw_wcB
+
+
 
 
 
