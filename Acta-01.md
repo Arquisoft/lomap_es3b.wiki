@@ -19,8 +19,8 @@ Durante la reunión se han tratado los siguientes temas y se han llegado a los s
 - Despliegue: TBD  
 # Tareas a realizar  
 Los miembros del equipo deberán realizar todas o la gran mayoría de las siguientes tareas:  
-- Mirar documentación o materiales de React para conocer el framework un poco mas en profundidad  
-- Mirar documentación para ver como hacer correctamente la [documentación]()
+- Mirar documentación o materiales de React para conocer el framework un poco mas en profundidad.  
+- Mirar documentación de [asciidoc](https://asciidoc.org) para ver como hacer correctamente la documentación.  
 
 
 
