@@ -20,7 +20,10 @@ Durante la reunión se han tratado los siguientes temas y se han llegado a los s
 # Tareas a realizar  
 Los miembros del equipo deberán realizar todas o la gran mayoría de las siguientes tareas:  
 - Mirar documentación o materiales de React para conocer el framework un poco mas en profundidad.  
-- Mirar documentación de [asciidoc](https://asciidoc.org) para ver como hacer correctamente la documentación.  
+- Mirar documentación de [Asciidoc](https://asciidoc.org) y del estandar [Arc42](https://docs.arc42.org/home/) para ver como hacer correctamente la documentación.  
+- Mirar documentación de [Markdown](https://www.markdownguide.org/basic-syntax/) para la realización de Actas e Issues
+- Cada miembro creará su propia rama del Git a partir de la rama Develop.
+
 
 
 
