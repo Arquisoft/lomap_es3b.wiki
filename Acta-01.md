@@ -4,7 +4,7 @@
 Lara (UO276026@uniovi.es) 
 Eloy (UO271588@uniovi.es) 
 Luis Manuel (UO282631@uniovi.es)
-Me falta uno  
+Miguel (UOXXXXXX@uniovi.es) 
 # Temas tratados durante la reunión :speech_balloon:  
 Durante la reunión se han tratado los siguientes temas y se han llegado a los siguientes acuerdos
 ## Organización del Github (Ramas) :triangular_flag_on_post:  
