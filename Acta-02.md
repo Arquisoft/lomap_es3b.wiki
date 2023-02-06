@@ -20,12 +20,15 @@ Se ha creado la ultima rama que quedaba (LuisManuel_UO282631)
 - Punto 3 (Ámbito y alcance): Eloy  
 - Punto 4 (Estrategia de la solución): Luis Manuel  
 
+## Documentación
 Para tener una ayuda a la hora de empezar a realizar la documentación de va a utilizar la documentación del grupo [es2a](https://arquisoft.github.io/dede_es2a/) del año 21/22. La documentación no está correcta del todo pero si que sirve como un punto de partida.  
 
 Toda la documentación realizada debe ser uniforme:
 - Todo diagrama debe incluir una leyenda donde se indique que es cada elemento.
 - Si una relación tiene un nombre todas las relaciones tienen que tener uno.
 - Buena práctica es hacer una tabla que amplíe un poco mas que es cada elemento.
+
+Se ha creado una carpeta de [OneDrive]() donde se van a guardar los bocetos y los diagramas de la aplicación para luego posteriormente incluirlos en la documentación una vez revisados por todos los miembros del equipo.
 
 ## Organización PODs/BBDD
 La información almacenada dentro del POD se decidirá cuando se llegue a un consenso en la forma de interoperar las diferentes aplicaciones del laboratorio entre sí. Lo que almacena la base de datos tiene que quedar determinado por lo estipulado por la Interoperabilidad.
