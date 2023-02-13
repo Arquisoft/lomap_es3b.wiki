@@ -12,7 +12,7 @@ La documentación realizada por los miembros está correcta, es posible que en u
 
 ## Decisión de diseño de front-end  
 En principio se va a realizar un diseño similar al propuesto por Lara en el siguiente boceto:
-![Boceto](https://www.flickr.com/photos/197757522@N08/52687622003/in/dateposted-public/)
+![Boceto](https://flic.kr/p/2ogPQpV)
 
 ## Distribución tareas de la documentación  
 - Puntos 5 y 9 (Building block view y design decissions): Miguel  
