@@ -11,7 +11,8 @@ Durante la reunión se han tratado los siguientes temas y se han llegado a los s
 La documentación realizada por los miembros está correcta, es posible que en un futuro se hagan cambios.
 
 ## Decisión de diseño de front-end  
-En principio se va a realizar un diseño similar al propuesto por Lara en el siguiente boceto: (añadir foto del onedrive).
+En principio se va a realizar un diseño similar al propuesto por Lara en el siguiente boceto:
+![Boceto](https://unioviedo-my.sharepoint.com/:i:/g/personal/uo277301_uniovi_es/EaWDuN_VKUZDl29zNbL7eOgBDp-xbkcD53HL3T-8THt1rg?e=nA5zoJ)
 
 ## Distribución tareas de la documentación  
 - Puntos 5 y 9 (Building block view y design decissions): Miguel  
