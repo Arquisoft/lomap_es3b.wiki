@@ -12,7 +12,7 @@ La documentación realizada por los miembros está correcta, es posible que en u
 
 ## Decisión de diseño de front-end  
 En principio se va a realizar un diseño similar al propuesto por Lara en el siguiente boceto:
-![Boceto](https://unioviedo-my.sharepoint.com/:i:/g/personal/uo277301_uniovi_es/EaWDuN_VKUZDl29zNbL7eOgBkun6mfufWDaV5mJRGZbK9A?e=0LXVms)
+![Boceto](https://www.flickr.com/photos/197757522@N08/52687622003/in/dateposted-public/)
 
 ## Distribución tareas de la documentación  
 - Puntos 5 y 9 (Building block view y design decissions): Miguel  
