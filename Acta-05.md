@@ -9,14 +9,22 @@
 Durante la clase de laboratorio el profesor a revisado la documentación y ha indicado los siguientes errores, problemas y mejoras con respecto a la documentación desplegada en el repositorio.
 
 ## Errores
-Cambiar diagrama punto 3 y arrastrar para todos los diagramas el mismo nombre para todos los diagramas
-Punto 6 Poner para que es cada caso de uso. Varios niveles de casos de uso
+### Punto 3
+Cambiar diagrama y arrastrar para todos los diagramas el mismo nombre de los elementos.
+### Punto 6
+Poner para que es cada caso de uso y hacer varios niveles de casos de uso
 
-## Mejoras
-En el punto 1.2 Calidad Especificar que es calidad de código con el ESLINT
-Usabilidad Utilizar un cuestionario o unos componentes específicos.
-Restricciones Organizacionales. Equipo poner que somos pocos en vez de los integrantes.
-Convenciones. Son decisiones propias no muy técnicas
+## Mejoras  
+### Punto 1.2  
+#### Calidad  
+Especificar que es calidad de código con el ESLINT  
+#### Usabilidad  
+Utilizar un cuestionario o unos componentes específicos.  
+
+### Restricciones Organizacionales  
+Equipo poner que somos pocos en vez de los integrantes.  
+### Convenciones  
+Son decisiones propias no muy técnicas  
 
 ## Asignación de tareas
 Miguel Logín
