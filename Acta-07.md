@@ -16,8 +16,8 @@ Instalación de Docker Toolbox y hemos hecho algunas pruebas para familiarizarno
 Hemos hablado sobre los datos que tendrán los lugares en los archivos JSON (nombre, coordenadas, comentarios, enlaces a fotos)  y los PODs (id's y puntuaciones).
 
 ## Tareas
-Hacer login y añadir un mapa a la aplicación con Leaflet.
-Cada miembro creará un archivo JSON de prueba.
-Uno de nosotros tendrá que crear una base de datos en MongoDB.
-Cada miembro deberá hacer el CSS de cada componente que haya creado.
-Actualizar documentación.
+- [ ] Hacer login y añadir un mapa a la aplicación con Leaflet.
+- [ ] Cada miembro creará un archivo JSON de prueba.
+- [ ] Uno de nosotros tendrá que crear una base de datos en MongoDB.
+- [ ] Cada miembro deberá hacer el CSS de cada componente que haya creado.
+- [ ] Actualizar documentación.
