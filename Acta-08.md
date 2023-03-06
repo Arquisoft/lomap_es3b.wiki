@@ -20,3 +20,4 @@ Hacer login y añadir un mapa a la aplicación con Leaflet.
 Cada miembro creará un archivo JSON de prueba.
 Uno de nosotros tendrá que crear una base de datos en MongoDB.
 Cada miembro deberá hacer el CSS de cada componente que haya creado.
+Actualizar documentación.
