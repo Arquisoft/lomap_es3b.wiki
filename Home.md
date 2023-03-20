@@ -6,3 +6,4 @@
 - [Acta 05](https://github.com/Arquisoft/lomap_es3b/wiki/Acta-05) (20/02/2023)
 - [Acta 06](https://github.com/Arquisoft/lomap_es3b/wiki/Acta-06) (27/02/2023)
 - [Acta 07](https://github.com/Arquisoft/lomap_es3b/wiki/Acta-07) (06/03/2023)
+- [Acta 08](https://github.com/Arquisoft/lomap_es3b/wiki/Acta-08) (20/03/2023)
