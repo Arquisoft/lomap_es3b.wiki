@@ -15,3 +15,4 @@ Se ha realizado el release de la V0.1
 - [ ] Corregir login.
 - [ ] Crear marcadores en el mapa al pinchar encima de él.
 - [ ] Preparar la aplicación para recoger elementos de MongoDB.
+- [ ] Crear las tareas en el apartado "Projects" para tener un seguimiento del trabajo realizado.
