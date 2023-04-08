@@ -1,1 +1,16 @@
-#Acta
+# Fecha :calendar:  
+27/03/2023 (Lunes)  
+# Participantes :busts_in_silhouette:
+- [x] Eloy (UO271588@uniovi.es)  
+- [x] Lara (UO276026@uniovi.es)  
+- [x] Luis Manuel (UO282631@uniovi.es)  
+- [x] Miguel (UO277301@uniovi.es)   
+
+# Revisión de issues
+Se ha revisado como iba la realización de las Issues planteados en la reunión anterior.
+Se ha llegado al acuerdo de que la Issue que permite la visualización de los mapas de amigos no va a ser posible de realizar para la primera versión de la aplicación y queda desplazada para la segunda versión estable de la aplicación.
+
+# Creación de nuevas Issues
+Se han creado dos nuevas Issues que son con las que se quiere llegar a la primera entrega estable del proyecto
+- [Issue LMES03B-014](https://github.com/Arquisoft/lomap_es3b/issues/68)
+- [Issue LMES03B-015](https://github.com/Arquisoft/lomap_es3b/issues/72)
