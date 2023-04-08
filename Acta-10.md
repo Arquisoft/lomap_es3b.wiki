@@ -22,3 +22,6 @@ Se ha llegado al acuerdo de que la Issue que permite la visualización de los ma
 Se han creado dos nuevas Issues que son con las que se quiere llegar a la primera entrega estable del proyecto
 - [Issue LMES03B-014](https://github.com/Arquisoft/lomap_es3b/issues/68)
 - [Issue LMES03B-015](https://github.com/Arquisoft/lomap_es3b/issues/72)
+- [Issue LMES03B-016](https://github.com/Arquisoft/lomap_es3b/issues/74)
+- [Issue LMES03B-017](https://github.com/Arquisoft/lomap_es3b/issues/73)
+
