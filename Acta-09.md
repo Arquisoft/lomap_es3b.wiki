@@ -21,6 +21,8 @@ Se han asignado las siguientes tareas a cada persona
 - Conexión con el POD de usuarios para la carga de lugares (Eloy)
 
 ## Issues Generados en esta reunión o que se tienen que generar
-
+- [Issue LMES3B-008](https://github.com/Arquisoft/lomap_es3b/issues/57)
+- [Issue LMES3B-009](https://github.com/Arquisoft/lomap_es3b/issues/57)
+- [Issue LMES3B-010](https://github.com/Arquisoft/lomap_es3b/issues/57)
 
 
