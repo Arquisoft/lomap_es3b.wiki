@@ -10,6 +10,7 @@
 Se revisó mediante Teams que ya funcionaban los tests de carga y los unitarios más las tareas realizadas desde la última reunión.
 
 # Despliegue
+Subida a master + despliegue de la aplicación
 
 # Tareas a realizar
 - Modificar la documentación (añadir las deudas técnicas)
