@@ -1,5 +1,5 @@
 # Fecha :calendar:  
-26/04/2023 (Miercoles)  
+26/04/2023 (Miercoles) --> Via Teams
 # Participantes :busts_in_silhouette:
 - [x] Eloy (UO271588@uniovi.es)  
 - [x] Luis Manuel (UO282631@uniovi.es)  
