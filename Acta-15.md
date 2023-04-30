@@ -16,5 +16,5 @@ Subida a master + despliegue de la aplicación
 - Modificar la documentación (añadir las deudas técnicas)
 - Crear cuenta en Cloudinary para guardar las imágenes de los lugares de la aplicación
 - Eliminar buscador
-- Añadir en el mapa por coordenadas
+- Poder añadir Lugar en el mapa por coordenadas, haciendo uso de la api de google
 
